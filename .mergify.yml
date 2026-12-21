@@ -27,7 +27,6 @@ priority_rules:
       - label = priority-low
 
 merge_queue:
-  mode: serial
   max_parallel_checks: 1
 
 merge_protections:
